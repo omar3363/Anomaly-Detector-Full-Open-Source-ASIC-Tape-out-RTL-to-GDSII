@@ -1,0 +1,20 @@
+Total number of Clock Roots: 1.
+Total number of Buffers Inserted: 420.
+Total number of Clock Subnets: 420.
+Total number of Sinks: 3420.
+Cells used:
+  sky130_fd_sc_hd__clkbuf_8: 419
+  sky130_fd_sc_hd__clkbuf_16: 1
+Dummys used:
+  sky130_fd_sc_hd__bufinv_16: 12
+  sky130_fd_sc_hd__clkbuf_4: 136
+  sky130_fd_sc_hd__clkbuf_8: 127
+  sky130_fd_sc_hd__clkinv_2: 40
+  sky130_fd_sc_hd__clkinv_4: 1
+  sky130_fd_sc_hd__clkinv_8: 3
+  sky130_fd_sc_hd__clkinvlp_4: 5
+  sky130_fd_sc_hd__inv_4: 1
+  sky130_fd_sc_hd__inv_6: 6
+  sky130_fd_sc_hd__inv_8: 8
+  sky130_fd_sc_hd__inv_12: 3
+  sky130_fd_sc_hd__inv_16: 2

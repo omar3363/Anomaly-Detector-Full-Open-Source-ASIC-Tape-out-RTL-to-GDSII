@@ -1,0 +1,1487 @@
+library (project_macro) {
+  comment                        : "";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1mA";
+  pulling_resistance_unit        : "1kohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20;
+  slew_lower_threshold_pct_fall : 20;
+  slew_upper_threshold_pct_rise : 80;
+  slew_upper_threshold_pct_fall : 80;
+  slew_derate_from_library : 1.0;
+
+
+  nom_process                    : 1.0;
+  nom_temperature                : 25.0;
+  nom_voltage                    : 1.80;
+
+  lu_table_template(template_1) {
+    variable_1 : total_output_net_capacitance;
+    index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+  }
+  type ("gpio_bot_dm") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 45;
+    bit_from : 44;
+    bit_to : 0;
+  }
+  type ("gpio_bot_in") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 15;
+    bit_from : 14;
+    bit_to : 0;
+  }
+  type ("gpio_bot_oeb") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 15;
+    bit_from : 14;
+    bit_to : 0;
+  }
+  type ("gpio_bot_out") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 15;
+    bit_from : 14;
+    bit_to : 0;
+  }
+  type ("gpio_rt_dm") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 27;
+    bit_from : 26;
+    bit_to : 0;
+  }
+  type ("gpio_rt_in") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 9;
+    bit_from : 8;
+    bit_to : 0;
+  }
+  type ("gpio_rt_oeb") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 9;
+    bit_from : 8;
+    bit_to : 0;
+  }
+  type ("gpio_rt_out") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 9;
+    bit_from : 8;
+    bit_to : 0;
+  }
+  type ("gpio_top_dm") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 42;
+    bit_from : 41;
+    bit_to : 0;
+  }
+  type ("gpio_top_in") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 14;
+    bit_from : 13;
+    bit_to : 0;
+  }
+  type ("gpio_top_oeb") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 14;
+    bit_from : 13;
+    bit_to : 0;
+  }
+  type ("gpio_top_out") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 14;
+    bit_from : 13;
+    bit_to : 0;
+  }
+
+  cell ("project_macro") {
+    area : 829021.312 
+    is_macro_cell : true;
+    pin("clk") {
+      direction : input;
+      clock : true;
+      capacitance : 0.1039;
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : min_clock_tree_path;
+	cell_rise(scalar) {
+          values("1.11077");
+	}
+	cell_fall(scalar) {
+          values("1.05003");
+	}
+      }
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : max_clock_tree_path;
+	cell_rise(scalar) {
+          values("1.39093");
+	}
+	cell_fall(scalar) {
+          values("1.35122");
+	}
+      }
+    }
+    pin("por_n") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("reset_n") {
+      direction : input;
+      capacitance : 0.0042;
+    }
+    bus("gpio_bot_dm") {
+      bus_type : gpio_bot_dm;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_bot_dm[44]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[43]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[42]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[41]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[40]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_dm[39]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_bot_dm[38]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[37]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[36]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[35]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[34]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_dm[33]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[32]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_bot_dm[31]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[30]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[29]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[28]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_dm[27]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[26]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[25]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[24]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[23]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[22]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_dm[21]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[20]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[19]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[18]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[17]") {
+      direction : output;
+      capacitance : 0.0025;
+    }
+    pin("gpio_bot_dm[16]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_dm[15]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[14]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[13]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[12]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[11]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[10]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_dm[9]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[8]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[7]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[6]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[5]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[4]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_dm[3]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[2]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[1]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_dm[0]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    }
+    bus("gpio_bot_in") {
+      bus_type : gpio_bot_in;
+      direction : input;
+      capacitance : 0.0000;
+    pin("gpio_bot_in[14]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[13]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[12]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[11]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[10]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[9]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[8]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[7]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[6]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[5]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[4]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[3]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[2]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[1]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_bot_in[0]") {
+      direction : input;
+      capacitance : 0.0044;
+      timing() {
+        related_pin : "clk";
+        timing_type : hold_rising;
+	rise_constraint(scalar) {
+          values("0.45121");
+	}
+	fall_constraint(scalar) {
+          values("0.47138");
+	}
+      }
+      timing() {
+        related_pin : "clk";
+        timing_type : setup_rising;
+	rise_constraint(scalar) {
+          values("-0.28438");
+	}
+	fall_constraint(scalar) {
+          values("-0.19626");
+	}
+      }
+    }
+    }
+    bus("gpio_bot_oeb") {
+      bus_type : gpio_bot_oeb;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_bot_oeb[14]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_oeb[13]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_oeb[12]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_oeb[11]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_oeb[10]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_bot_oeb[9]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_oeb[8]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_bot_oeb[7]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_oeb[6]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_bot_oeb[5]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_oeb[4]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_bot_oeb[3]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_oeb[2]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_bot_oeb[1]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_oeb[0]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    }
+    bus("gpio_bot_out") {
+      bus_type : gpio_bot_out;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_bot_out[14]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_out[13]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_out[12]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_out[11]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_out[10]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    pin("gpio_bot_out[9]") {
+      direction : output;
+      capacitance : 0.0023;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.26835,2.27068,2.28016,2.31466,2.45481,3.09521,6.05558");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02099,0.03004,0.07073,0.26590,1.18139,5.38513");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.19992,2.20189,2.20955,2.23281,2.30157,2.57303,3.82049");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48503,2.21275");
+	}
+      }
+    }
+    pin("gpio_bot_out[8]") {
+      direction : output;
+      capacitance : 0.0025;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.28921,2.29153,2.30101,2.33551,2.47566,3.11611,6.07690");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02099,0.03005,0.07073,0.26591,1.18141,5.38533");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.21653,2.21851,2.22616,2.24942,2.31819,2.58964,3.83710");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48503,2.21276");
+	}
+      }
+    }
+    pin("gpio_bot_out[7]") {
+      direction : output;
+      capacitance : 0.0024;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.36017,2.36250,2.37200,2.40653,2.54665,3.18668,6.14430");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01895,0.02097,0.03002,0.07072,0.26584,1.18126,5.38383");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.31436,2.31633,2.32399,2.34725,2.41602,2.68746,3.93494");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48501,2.21274");
+	}
+      }
+    }
+    pin("gpio_bot_out[6]") {
+      direction : output;
+      capacitance : 0.0025;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.56617,2.56849,2.57797,2.61248,2.75263,3.39303,6.35350");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02099,0.03004,0.07073,0.26590,1.18139,5.38518");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.44059,2.44256,2.45022,2.47348,2.54225,2.81370,4.06116");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48502,2.21275");
+	}
+      }
+    }
+    pin("gpio_bot_out[5]") {
+      direction : output;
+      capacitance : 0.0024;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.38768,2.39001,2.39951,2.43404,2.57416,3.21426,6.17242");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01895,0.02098,0.03003,0.07073,0.26585,1.18128,5.38408");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.32313,2.32511,2.33276,2.35602,2.42479,2.69624,3.94371");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48502,2.21274");
+	}
+      }
+    }
+    pin("gpio_bot_out[4]") {
+      direction : output;
+      capacitance : 0.0025;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.44423,2.44656,2.45603,2.49053,2.63069,3.27118,6.23227");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02099,0.03005,0.07074,0.26591,1.18142,5.38547");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.34723,2.34920,2.35686,2.38011,2.44888,2.72033,3.96780");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48503,2.21275");
+	}
+      }
+    }
+    pin("gpio_bot_out[3]") {
+      direction : output;
+      capacitance : 0.0024;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.50697,2.50929,2.51876,2.55325,2.69341,3.33404,6.29618");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02100,0.03006,0.07074,0.26594,1.18147,5.38597");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.38995,2.39192,2.39958,2.42283,2.49160,2.76305,4.01051");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01881,0.02005,0.02508,0.04324,0.11873,0.48504,2.21277");
+	}
+      }
+    }
+    pin("gpio_bot_out[2]") {
+      direction : output;
+      capacitance : 0.0025;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.58921,2.59154,2.60103,2.63555,2.77569,3.41593,6.37519");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01895,0.02098,0.03003,0.07073,0.26587,1.18133,5.38460");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.44613,2.44811,2.45577,2.47903,2.54780,2.81924,4.06672");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48501,2.21273");
+	}
+      }
+    }
+    pin("gpio_bot_out[1]") {
+      direction : output;
+      capacitance : 0.0023;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.39223,2.39456,2.40405,2.43856,2.57870,3.21897,6.17843");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01895,0.02098,0.03004,0.07073,0.26588,1.18134,5.38470");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.13351,2.13549,2.14314,2.16640,2.23517,2.50662,3.75409");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48502,2.21274");
+	}
+      }
+    }
+    pin("gpio_bot_out[0]") {
+      direction : output;
+      capacitance : 0.0022;
+    }
+    }
+    bus("gpio_rt_dm") {
+      bus_type : gpio_rt_dm;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_rt_dm[26]") {
+      direction : output;
+      capacitance : 0.0020;
+    }
+    pin("gpio_rt_dm[25]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[24]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[23]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[22]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[21]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[20]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[19]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[18]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[17]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[16]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[15]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[14]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[13]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[12]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[11]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[10]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[9]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[8]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[7]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[6]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[5]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[4]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[3]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[2]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_dm[1]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_dm[0]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    }
+    bus("gpio_rt_in") {
+      bus_type : gpio_rt_in;
+      direction : input;
+      capacitance : 0.0000;
+    pin("gpio_rt_in[8]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_rt_in[7]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_rt_in[6]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_rt_in[5]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_rt_in[4]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_rt_in[3]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_rt_in[2]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_rt_in[1]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_rt_in[0]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    }
+    bus("gpio_rt_oeb") {
+      bus_type : gpio_rt_oeb;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_rt_oeb[8]") {
+      direction : output;
+      capacitance : 0.0018;
+    }
+    pin("gpio_rt_oeb[7]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_oeb[6]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_oeb[5]") {
+      direction : output;
+      capacitance : 0.0020;
+    }
+    pin("gpio_rt_oeb[4]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_oeb[3]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_oeb[2]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_oeb[1]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_oeb[0]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    }
+    bus("gpio_rt_out") {
+      bus_type : gpio_rt_out;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_rt_out[8]") {
+      direction : output;
+      capacitance : 0.0019;
+    }
+    pin("gpio_rt_out[7]") {
+      direction : output;
+      capacitance : 0.0022;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.36278,2.36511,2.37461,2.40914,2.54926,3.18932,6.14717");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01895,0.02097,0.03002,0.07072,0.26584,1.18127,5.38393");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.30590,2.30788,2.31554,2.33880,2.40757,2.67901,3.92649");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48501,2.21273");
+	}
+      }
+    }
+    pin("gpio_rt_out[6]") {
+      direction : output;
+      capacitance : 0.0022;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.38569,2.38802,2.39749,2.43197,2.57214,3.21279,6.17514");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02100,0.03006,0.07074,0.26594,1.18148,5.38607");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.28714,2.28911,2.29677,2.32002,2.38879,2.66025,3.90770");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01881,0.02005,0.02508,0.04324,0.11873,0.48505,2.21277");
+	}
+      }
+    }
+    pin("gpio_rt_out[5]") {
+      direction : output;
+      capacitance : 0.0022;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.32198,2.32430,2.33378,2.36827,2.50843,3.14896,6.11034");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02099,0.03005,0.07074,0.26592,1.18143,5.38561");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.23930,2.24128,2.24893,2.27219,2.34096,2.61241,3.85987");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01881,0.02005,0.02508,0.04324,0.11873,0.48504,2.21276");
+	}
+      }
+    }
+    pin("gpio_rt_out[4]") {
+      direction : output;
+      capacitance : 0.0022;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.29843,2.30075,2.31023,2.34473,2.48488,3.12537,6.08643");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02099,0.03005,0.07074,0.26591,1.18142,5.38546");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.22082,2.22280,2.23045,2.25371,2.32248,2.59393,3.84139");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48503,2.21276");
+	}
+      }
+    }
+    pin("gpio_rt_out[3]") {
+      direction : output;
+      capacitance : 0.0022;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.26100,2.26332,2.27281,2.30731,2.44746,3.08787,6.04836");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02099,0.03004,0.07073,0.26590,1.18139,5.38519");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.19325,2.19523,2.20288,2.22614,2.29491,2.56636,3.81383");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48503,2.21275");
+	}
+      }
+    }
+    pin("gpio_rt_out[2]") {
+      direction : output;
+      capacitance : 0.0023;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.20933,2.21165,2.22114,2.25565,2.39579,3.03612,5.99597");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01895,0.02098,0.03004,0.07073,0.26589,1.18136,5.38488");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.15277,2.15475,2.16240,2.18566,2.25443,2.52588,3.77335");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48502,2.21275");
+	}
+      }
+    }
+    pin("gpio_rt_out[1]") {
+      direction : output;
+      capacitance : 0.0022;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.26578,2.26811,2.27759,2.31209,2.45224,3.09269,6.05347");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02099,0.03005,0.07073,0.26591,1.18141,5.38532");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.19294,2.19492,2.20258,2.22583,2.29460,2.56605,3.81352");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01880,0.02005,0.02508,0.04324,0.11873,0.48503,2.21275");
+	}
+      }
+    }
+    pin("gpio_rt_out[0]") {
+      direction : output;
+      capacitance : 0.0022;
+      timing() {
+        related_pin : "clk";
+        timing_type : rising_edge;
+	cell_rise(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.38125,2.38358,2.39304,2.42752,2.56769,3.20838,6.17097");
+	}
+	rise_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01896,0.02100,0.03006,0.07074,0.26595,1.18149,5.38618");
+	}
+	cell_fall(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("2.27727,2.27924,2.28690,2.31015,2.37892,2.65038,3.89783");
+	}
+	fall_transition(template_1) {
+          index_1("0.00050,  0.00232,  0.01077,  0.05000,  0.23208,  1.07722,  5.00000");
+          values("0.01881,0.02005,0.02508,0.04324,0.11873,0.48505,2.21277");
+	}
+      }
+    }
+    }
+    bus("gpio_top_dm") {
+      bus_type : gpio_top_dm;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_top_dm[41]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[40]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[39]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[38]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[37]") {
+      direction : output;
+      capacitance : 0.0025;
+    }
+    pin("gpio_top_dm[36]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[35]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[34]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[33]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[32]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[31]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[30]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[29]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[28]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[27]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[26]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[25]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_top_dm[24]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[23]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[22]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[21]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[20]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[19]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[18]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[17]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[16]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_top_dm[15]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[14]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[13]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[12]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[11]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[10]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[9]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[8]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[7]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[6]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[5]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[4]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_top_dm[3]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[2]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[1]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_dm[0]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    }
+    bus("gpio_top_in") {
+      bus_type : gpio_top_in;
+      direction : input;
+      capacitance : 0.0000;
+    pin("gpio_top_in[13]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[12]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[11]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[10]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[9]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[8]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[7]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[6]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[5]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[4]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[3]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[2]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[1]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    pin("gpio_top_in[0]") {
+      direction : input;
+      capacitance : 0.0000;
+    }
+    }
+    bus("gpio_top_oeb") {
+      bus_type : gpio_top_oeb;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_top_oeb[13]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_top_oeb[12]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[11]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[10]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_top_oeb[9]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[8]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[7]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[6]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_top_oeb[5]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[4]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[3]") {
+      direction : output;
+      capacitance : 0.0024;
+    }
+    pin("gpio_top_oeb[2]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[1]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_oeb[0]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    }
+    bus("gpio_top_out") {
+      bus_type : gpio_top_out;
+      direction : output;
+      capacitance : 0.0000;
+    pin("gpio_top_out[13]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[12]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[11]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[10]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[9]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[8]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[7]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[6]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[5]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[4]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[3]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[2]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[1]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    pin("gpio_top_out[0]") {
+      direction : output;
+      capacitance : 0.0023;
+    }
+    }
+  }
+
+}

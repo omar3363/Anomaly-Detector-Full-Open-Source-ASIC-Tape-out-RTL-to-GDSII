@@ -1,0 +1,1309 @@
+Starting…
+Running 'Verilator.Lint' at 'runs/TraceGuard_Final/01-verilator-lint'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/01-verilator-lint/verilator-lint.log'[/repr.filename]…
+Running 'Checker.LintTimingConstructs' at 'runs/TraceGuard_Final/02-checker-linttimingconstructs'…
+Check for Lint Timing Errors clear.
+Running 'Checker.LintErrors' at 'runs/TraceGuard_Final/03-checker-linterrors'…
+Check for Lint errors clear.
+Running 'Checker.LintWarnings' at 'runs/TraceGuard_Final/04-checker-lintwarnings'…
+29 Lint warnings found.
+Running 'Yosys.JsonHeader' at 'runs/TraceGuard_Final/05-yosys-jsonheader'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/05-yosys-jsonheader/yosys-jsonheader.log'[/repr.filename]…
+Running 'Yosys.Synthesis' at 'runs/TraceGuard_Final/06-yosys-synthesis'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/06-yosys-synthesis/yosys-synthesis.log'[/repr.filename]…
+Parsing synthesis checks…
+Running 'Checker.YosysUnmappedCells' at 'runs/TraceGuard_Final/07-checker-yosysunmappedcells'…
+Check for Unmapped Yosys instances clear.
+Running 'Checker.YosysSynthChecks' at 'runs/TraceGuard_Final/08-checker-yosyssynthchecks'…
+Check for Yosys check errors clear.
+Running 'Checker.NetlistAssignStatements' at 'runs/TraceGuard_Final/09-checker-netlistassignstatements'…
+Running 'OpenROAD.CheckSDCFiles' at 'runs/TraceGuard_Final/10-openroad-checksdcfiles'…
+Running 'OpenROAD.CheckMacroInstances' at 'runs/TraceGuard_Final/11-openroad-checkmacroinstances'…
+No macros found, skipping instance check…
+Running 'OpenROAD.STAPrePNR' at 'runs/TraceGuard_Final/12-openroad-staprepnr'…
+Starting STA for the nom_tt_025C_1v80 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/12-openroad-staprepnr/nom_tt_025C_1v80/sta.log'[/repr.filename]…
+Starting STA for the nom_ss_100C_1v60 timing corner…
+Starting STA for the nom_ff_n40C_1v95 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/12-openroad-staprepnr/nom_ss_100C_1v60/sta.log'[/repr.filename]…
+Skipping corner min_tt_025C_1v80 for STA (identical to nom_tt_025C_1v80 at this stage)…
+Skipping corner min_ss_100C_1v60 for STA (identical to nom_ss_100C_1v60 at this stage)…
+Skipping corner min_ff_n40C_1v95 for STA (identical to nom_ff_n40C_1v95 at this stage)…
+Skipping corner max_tt_025C_1v80 for STA (identical to nom_tt_025C_1v80 at this stage)…
+Skipping corner max_ss_100C_1v60 for STA (identical to nom_ss_100C_1v60 at this stage)…
+Skipping corner max_ff_n40C_1v95 for STA (identical to nom_ff_n40C_1v95 at this stage)…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/12-openroad-staprepnr/nom_ff_n40C_1v95/sta.log'[/repr.filename]…
+Finished STA for the nom_ss_100C_1v60 timing corner.
+Finished STA for the nom_ff_n40C_1v95 timing corner.
+Finished STA for the nom_tt_025C_1v80 timing corner.
+Running 'OpenROAD.Floorplan' at 'runs/TraceGuard_Final/13-openroad-floorplan'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/13-openroad-floorplan/openroad-floorplan.log'[/repr.filename]…
+Running 'OpenROAD.DumpRCValues' at 'runs/TraceGuard_Final/14-openroad-dumprcvalues'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/14-openroad-dumprcvalues/openroad-dumprcvalues.log'[/repr.filename]…
+Running 'Odb.CheckMacroAntennaProperties' at 'runs/TraceGuard_Final/15-odb-checkmacroantennaproperties'…
+No cells provided, skipping 'Odb.CheckMacroAntennaProperties'…
+Running 'Odb.SetPowerConnections' at 'runs/TraceGuard_Final/16-odb-setpowerconnections'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/16-odb-setpowerconnections/odb-setpowerconnections.log'[/repr.filename]…
+Running 'Odb.ManualMacroPlacement' at 'runs/TraceGuard_Final/17-odb-manualmacroplacement'…
+No instances found, skipping 'Odb.ManualMacroPlacement'…
+Running 'OpenROAD.CutRows' at 'runs/TraceGuard_Final/18-openroad-cutrows'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/18-openroad-cutrows/openroad-cutrows.log'[/repr.filename]…
+Running 'OpenROAD.TapEndcapInsertion' at 'runs/TraceGuard_Final/19-openroad-tapendcapinsertion'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/19-openroad-tapendcapinsertion/openroad-tapendcapinsertion.log'[/repr.filename]…
+Running 'Odb.AddPDNObstructions' at 'runs/TraceGuard_Final/20-odb-addpdnobstructions'…
+'PDN_OBSTRUCTIONS' is not defined. Skipping 'Odb.AddPDNObstructions'…
+Running 'OpenROAD.GeneratePDN' at 'runs/TraceGuard_Final/21-openroad-generatepdn'…
+'PDN_CFG' not explicitly set, setting it to /nix/store/dvl0axlikmchlnqgk5880gqkgnak5szw-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/openroad/common/pdn_cfg.tcl…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/21-openroad-generatepdn/openroad-generatepdn.log'[/repr.filename]…
+Running 'Odb.RemovePDNObstructions' at 'runs/TraceGuard_Final/22-odb-removepdnobstructions'…
+'PDN_OBSTRUCTIONS' is not defined. Skipping 'Odb.RemovePDNObstructions'…
+Running 'Odb.AddRoutingObstructions' at 'runs/TraceGuard_Final/23-odb-addroutingobstructions'…
+'ROUTING_OBSTRUCTIONS' is not defined. Skipping 'Odb.AddRoutingObstructions'…
+Running 'OpenROAD.GlobalPlacementSkipIO' at 'runs/TraceGuard_Final/24-openroad-globalplacementskipio'…
+I/O pins were loaded from /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/fixed_dont_change/project_macro.def. Returning state unaltered…
+Running 'OpenROAD.IOPlacement' at 'runs/TraceGuard_Final/25-openroad-ioplacement'…
+I/O pins were loaded from /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/fixed_dont_change/project_macro.def. Skipping OpenROAD.IOPlacement…
+Running 'Odb.CustomIOPlacement' at 'runs/TraceGuard_Final/26-odb-customioplacement'…
+No custom I/O placement file configured, skipping 'Odb.CustomIOPlacement'…
+Running 'Odb.ApplyDEFTemplate' at 'runs/TraceGuard_Final/27-odb-applydeftemplate'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/27-odb-applydeftemplate/odb-applydeftemplate.log'[/repr.filename]…
+Bterm vccd1 is declared as a 'POWER' pin. It will be ignored.
+Bterm vssd1 is declared as a 'GROUND' pin. It will be ignored.
+Running 'OpenROAD.GlobalPlacement' at 'runs/TraceGuard_Final/28-openroad-globalplacement'…
+'PL_TARGET_DENSITY_PCT' not explicitly set, using dynamically calculated target density: 32.056300…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/28-openroad-globalplacement/openroad-globalplacement.log'[/repr.filename]…
+[GRT-0281] Net clk has a large fanout of 3421 terminals.
+[GRT-0281] Net reset_n has a large fanout of 1103 terminals.
+Running 'Odb.WriteVerilogHeader' at 'runs/TraceGuard_Final/29-odb-writeverilogheader'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/29-odb-writeverilogheader/odb-writeverilogheader.log'[/repr.filename]…
+Running 'Checker.PowerGridViolations' at 'runs/TraceGuard_Final/30-checker-powergridviolations'…
+Check for power grid violations (as reported by OpenROAD PSM- you may ignore these if LVS passes) clear.
+Running 'OpenROAD.STAMidPNR' at 'runs/TraceGuard_Final/31-openroad-stamidpnr'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/31-openroad-stamidpnr/openroad-stamidpnr.log'[/repr.filename]…
+Running 'OpenROAD.RepairDesignPostGPL' at 'runs/TraceGuard_Final/32-openroad-repairdesignpostgpl'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/32-openroad-repairdesignpostgpl/openroad-repairdesignpostgpl.log'[/repr.filename]…
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[RSZ-0020] found 2 floating nets.
+Running 'Odb.ManualGlobalPlacement' at 'runs/TraceGuard_Final/33-odb-manualglobalplacement'…
+'MANUAL_GLOBAL_PLACEMENTS' not set. Skipping 'Odb.ManualGlobalPlacement'…
+Running 'OpenROAD.DetailedPlacement' at 'runs/TraceGuard_Final/34-openroad-detailedplacement'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/34-openroad-detailedplacement/openroad-detailedplacement.log'[/repr.filename]…
+Running 'OpenROAD.CTS' at 'runs/TraceGuard_Final/35-openroad-cts'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/35-openroad-cts/openroad-cts.log'[/repr.filename]…
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Running 'OpenROAD.STAMidPNR-1' at 'runs/TraceGuard_Final/36-openroad-stamidpnr-1'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/36-openroad-stamidpnr-1/openroad-stamidpnr-1.log'[/repr.filename]…
+Running 'OpenROAD.ResizerTimingPostCTS' at 'runs/TraceGuard_Final/37-openroad-resizertimingpostcts'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/37-openroad-resizertimingpostcts/openroad-resizertimingpostcts.log'[/repr.filename]…
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Running 'OpenROAD.STAMidPNR-2' at 'runs/TraceGuard_Final/38-openroad-stamidpnr-2'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/38-openroad-stamidpnr-2/openroad-stamidpnr-2.log'[/repr.filename]…
+Running 'OpenROAD.GlobalRouting' at 'runs/TraceGuard_Final/39-openroad-globalrouting'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/39-openroad-globalrouting/openroad-globalrouting.log'[/repr.filename]…
+Running 'OpenROAD.CheckAntennas' at 'runs/TraceGuard_Final/40-openroad-checkantennas'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/40-openroad-checkantennas/openroad-checkantennas.log'[/repr.filename]…
+Running 'OpenROAD.RepairDesignPostGRT' at 'runs/TraceGuard_Final/41-openroad-repairdesignpostgrt'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/41-openroad-repairdesignpostgrt/openroad-repairdesignpostgrt.log'[/repr.filename]…
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28951_/D in net _00000_.
+[EST-0026] Missing route to pin _12857_/Y in net _00000_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin _28953_/D in net _00001_.
+[EST-0026] Missing route to pin _12852_/X in net _00001_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire357/A in net _00004_.
+[EST-0026] Missing route to pin _22072_/A in net _00004_.
+[EST-0026] Missing route to pin _12830_/Y in net _00004_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin wire391/A in net _00005_.
+[EST-0026] Missing route to pin _22016_/A in net _00005_.
+[EST-0026] Missing route to pin _12815_/Y in net _00005_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28987_/D in net _00006_.
+[EST-0026] Missing route to pin _13008_/B1 in net _00006_.
+[EST-0026] Missing route to pin _12811_/X in net _00006_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28949_/D in net _00007_.
+[EST-0026] Missing route to pin _13471_/X in net _00007_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28950_/D in net _00008_.
+[EST-0026] Missing route to pin _13480_/Y in net _00008_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28952_/D in net _00009_.
+[EST-0026] Missing route to pin _13477_/X in net _00009_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28945_/D in net _00010_.
+[EST-0026] Missing route to pin _13358_/Y in net _00010_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28948_/D in net _00013_.
+[EST-0026] Missing route to pin _13360_/Y in net _00013_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28943_/D in net _00016_.
+[EST-0026] Missing route to pin _13104_/X in net _00016_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28944_/D in net _00017_.
+[EST-0026] Missing route to pin _13100_/X in net _00017_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28939_/D in net _00019_.
+[EST-0026] Missing route to pin _13092_/X in net _00019_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28940_/D in net _00020_.
+[EST-0026] Missing route to pin _13089_/Y in net _00020_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28919_/D in net _00021_.
+[EST-0026] Missing route to pin _13038_/X in net _00021_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28929_/D in net _00022_.
+[EST-0026] Missing route to pin _13059_/Y in net _00022_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28932_/D in net _00023_.
+[EST-0026] Missing route to pin _13055_/X in net _00023_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28936_/D in net _00025_.
+[EST-0026] Missing route to pin _13049_/Y in net _00025_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28937_/D in net _00026_.
+[EST-0026] Missing route to pin _13043_/Y in net _00026_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28923_/D in net _00027_.
+[EST-0026] Missing route to pin _13080_/X in net _00027_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28928_/D in net _00028_.
+[EST-0026] Missing route to pin _13078_/X in net _00028_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28915_/D in net _00029_.
+[EST-0026] Missing route to pin _13026_/X in net _00029_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28918_/D in net _00032_.
+[EST-0026] Missing route to pin _13029_/Y in net _00032_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28911_/D in net _00033_.
+[EST-0026] Missing route to pin _13007_/Y in net _00033_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28912_/D in net _00034_.
+[EST-0026] Missing route to pin _13017_/X in net _00034_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28913_/D in net _00035_.
+[EST-0026] Missing route to pin _13015_/X in net _00035_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28955_/D in net _00037_.
+[EST-0026] Missing route to pin _20271_/A1 in net _00037_.
+[EST-0026] Missing route to pin _20266_/A in net _00037_.
+[EST-0026] Missing route to pin _20264_/S in net _00037_.
+[EST-0026] Missing route to pin _20260_/S in net _00037_.
+[EST-0026] Missing route to pin _20257_/S in net _00037_.
+[EST-0026] Missing route to pin _20254_/S in net _00037_.
+[EST-0026] Missing route to pin _20251_/S in net _00037_.
+[EST-0026] Missing route to pin _20248_/S in net _00037_.
+[EST-0026] Missing route to pin _20245_/S in net _00037_.
+[EST-0026] Missing route to pin _20242_/S in net _00037_.
+[EST-0026] Missing route to pin _13085_/B1 in net _00037_.
+[EST-0026] Missing route to pin _12993_/Y in net _00037_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28983_/D in net _00038_.
+[EST-0026] Missing route to pin _12990_/Y in net _00038_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28982_/D in net _00039_.
+[EST-0026] Missing route to pin _19865_/S in net _00039_.
+[EST-0026] Missing route to pin _19863_/S in net _00039_.
+[EST-0026] Missing route to pin _19181_/A in net _00039_.
+[EST-0026] Missing route to pin _12982_/X in net _00039_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28979_/D in net _00040_.
+[EST-0026] Missing route to pin _19587_/A in net _00040_.
+[EST-0026] Missing route to pin _12988_/Y in net _00040_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28984_/D in net _00041_.
+[EST-0026] Missing route to pin _13533_/X in net _00041_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28976_/D in net _00042_.
+[EST-0026] Missing route to pin _12961_/Y in net _00042_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28978_/D in net _00043_.
+[EST-0026] Missing route to pin _12921_/Y in net _00043_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28980_/D in net _00044_.
+[EST-0026] Missing route to pin _19934_/B1 in net _00044_.
+[EST-0026] Missing route to pin _12874_/X in net _00044_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28981_/D in net _00045_.
+[EST-0026] Missing route to pin _12931_/Y in net _00045_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28966_/D in net _00046_.
+[EST-0026] Missing route to pin _13100_/B1 in net _00046_.
+[EST-0026] Missing route to pin _12861_/X in net _00046_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28967_/D in net _00047_.
+[EST-0026] Missing route to pin _13532_/X in net _00047_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28968_/D in net _00048_.
+[EST-0026] Missing route to pin _13507_/Y in net _00048_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28969_/D in net _00049_.
+[EST-0026] Missing route to pin _13509_/Y in net _00049_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28971_/D in net _00051_.
+[EST-0026] Missing route to pin _13514_/Y in net _00051_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28972_/D in net _00052_.
+[EST-0026] Missing route to pin _13519_/Y in net _00052_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28974_/D in net _00054_.
+[EST-0026] Missing route to pin _13528_/Y in net _00054_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28956_/D in net _00056_.
+[EST-0026] Missing route to pin _13482_/X in net _00056_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28960_/D in net _00057_.
+[EST-0026] Missing route to pin _13489_/Y in net _00057_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28959_/D in net _00058_.
+[EST-0026] Missing route to pin _13496_/Y in net _00058_.
+[EST-0026] Missing route to pin _28958_/D in net _00059_.
+[EST-0026] Missing route to pin _13484_/Y in net _00059_.
+[EST-0026] Missing route to pin _28958_/D in net _00059_.
+[EST-0026] Missing route to pin _13484_/Y in net _00059_.
+[EST-0026] Missing route to pin _28958_/D in net _00059_.
+[EST-0026] Missing route to pin _13484_/Y in net _00059_.
+[EST-0026] Missing route to pin _28958_/D in net _00059_.
+[EST-0026] Missing route to pin _13484_/Y in net _00059_.
+[EST-0026] Missing route to pin _28958_/D in net _00059_.
+[EST-0026] Missing route to pin _13484_/Y in net _00059_.
+[EST-0026] message limit (1000) reached. This message will no longer print.
+Running 'Odb.DiodesOnPorts' at 'runs/TraceGuard_Final/42-odb-diodesonports'…
+Running 'Odb.PortDiodePlacement' at 'runs/TraceGuard_Final/42-odb-diodesonports/1-odb-portdiodeplacement'…
+'GPL_CELL_PADDING' is set to 0. This step may cause overlap failures.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/42-odb-diodesonports/1-odb-portdiodeplacement/odb-portdiodeplacement.log'[/repr.filename]…
+Running 'OpenROAD.DetailedPlacement' at 'runs/TraceGuard_Final/42-odb-diodesonports/2-openroad-detailedplacement'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/42-odb-diodesonports/2-openroad-detailedplacement/openroad-detailedplacement.log'[/repr.filename]…
+Running 'OpenROAD.GlobalRouting' at 'runs/TraceGuard_Final/42-odb-diodesonports/3-openroad-globalrouting'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/42-odb-diodesonports/3-openroad-globalrouting/openroad-globalrouting.log'[/repr.filename]…
+Running 'Odb.HeuristicDiodeInsertion' at 'runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion'…
+Running 'Odb.FuzzyDiodePlacement' at 'runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/1-odb-fuzzydiodeplacement'…
+'GPL_CELL_PADDING' is set to 0. This step may cause overlap failures.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/1-odb-fuzzydiodeplacement/odb-fuzzydiodeplacement.log'[/repr.filename]…
+Running 'OpenROAD.DetailedPlacement' at 'runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/2-openroad-detailedplacement'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/2-openroad-detailedplacement/openroad-detailedplacement.log'[/repr.filename]…
+Running 'OpenROAD.GlobalRouting' at 'runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/3-openroad-globalrouting'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/3-openroad-globalrouting/openroad-globalrouting.log'[/repr.filename]…
+Running 'OpenROAD.RepairAntennas' at 'runs/TraceGuard_Final/44-openroad-repairantennas'…
+Running 'OpenROAD.DiodeInsertion' at 'runs/TraceGuard_Final/44-openroad-repairantennas/1-openroad-diodeinsertion'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/44-openroad-repairantennas/1-openroad-diodeinsertion/openroad-diodeinsertion.log'[/repr.filename]…
+Running 'OpenROAD.CheckAntennas' at 'runs/TraceGuard_Final/44-openroad-repairantennas/2-openroad-checkantennas'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/44-openroad-repairantennas/2-openroad-checkantennas/openroad-checkantennas.log'[/repr.filename]…
+Gating variable for step 'OpenROAD.ResizerTimingPostGRT' set to 'False'- the step will be skipped.
+Skipping step 'Resizer Timing Optimizations (Post-Global Routing)'…
+Running 'OpenROAD.STAMidPNR-3' at 'runs/TraceGuard_Final/45-openroad-stamidpnr-3'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/45-openroad-stamidpnr-3/openroad-stamidpnr-3.log'[/repr.filename]…
+Running 'OpenROAD.DetailedRouting' at 'runs/TraceGuard_Final/46-openroad-detailedrouting'…
+Running TritonRoute with 4 threads…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/46-openroad-detailedrouting/openroad-detailedrouting.log'[/repr.filename]…
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+Running 'Odb.RemoveRoutingObstructions' at 'runs/TraceGuard_Final/47-odb-removeroutingobstructions'…
+'ROUTING_OBSTRUCTIONS' is not defined. Skipping 'Odb.RemoveRoutingObstructions'…
+Running 'OpenROAD.CheckAntennas-1' at 'runs/TraceGuard_Final/48-openroad-checkantennas-1'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/48-openroad-checkantennas-1/openroad-checkantennas-1.log'[/repr.filename]…
+Running 'Checker.TrDRC' at 'runs/TraceGuard_Final/49-checker-trdrc'…
+Check for Routing DRC errors clear.
+Running 'Odb.ReportDisconnectedPins' at 'runs/TraceGuard_Final/50-odb-reportdisconnectedpins'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/50-odb-reportdisconnectedpins/odb-reportdisconnectedpins.log'[/repr.filename]…
+Running 'Checker.DisconnectedPins' at 'runs/TraceGuard_Final/51-checker-disconnectedpins'…
+Check for critical disconnected pins clear.
+Running 'Odb.ReportWireLength' at 'runs/TraceGuard_Final/52-odb-reportwirelength'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/52-odb-reportwirelength/odb-reportwirelength.log'[/repr.filename]…
+Running 'Checker.WireLength' at 'runs/TraceGuard_Final/53-checker-wirelength'…
+Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
+Running 'OpenROAD.FillInsertion' at 'runs/TraceGuard_Final/54-openroad-fillinsertion'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/54-openroad-fillinsertion/openroad-fillinsertion.log'[/repr.filename]…
+Running 'Odb.CellFrequencyTables' at 'runs/TraceGuard_Final/55-odb-cellfrequencytables'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/55-odb-cellfrequencytables/buffer_list.txt'[/repr.filename]…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/55-odb-cellfrequencytables/odb-cellfrequencytables.log'[/repr.filename]…
+Running 'OpenROAD.RCX' at 'runs/TraceGuard_Final/56-openroad-rcx'…
+Running RCX for corners matching nom_* (/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/56-openroad-rcx/nom/rcx.log)…
+Running RCX for corners matching min_* (/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/56-openroad-rcx/min/rcx.log)…
+Running RCX for corners matching max_* (/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/56-openroad-rcx/max/rcx.log)…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/56-openroad-rcx/nom/rcx.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/56-openroad-rcx/max/rcx.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/56-openroad-rcx/min/rcx.log'[/repr.filename]…
+Finished RCX for corners matching nom_*.
+Finished RCX for corners matching min_*.
+Finished RCX for corners matching max_*.
+Running 'OpenROAD.STAPostPNR' at 'runs/TraceGuard_Final/57-openroad-stapostpnr'…
+Starting STA for the nom_tt_025C_1v80 timing corner…
+Starting STA for the nom_ss_100C_1v60 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/nom_ss_100C_1v60/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/nom_tt_025C_1v80/sta.log'[/repr.filename]…
+Starting STA for the nom_ff_n40C_1v95 timing corner…
+Starting STA for the min_tt_025C_1v80 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/min_tt_025C_1v80/sta.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/nom_ff_n40C_1v95/sta.log'[/repr.filename]…
+Finished STA for the nom_ss_100C_1v60 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/nom_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
+Finished STA for the min_tt_025C_1v80 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/min_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
+Finished STA for the nom_tt_025C_1v80 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/nom_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
+Finished STA for the nom_ff_n40C_1v95 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/nom_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
+Starting STA for the min_ss_100C_1v60 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/min_ss_100C_1v60/sta.log'[/repr.filename]…
+Starting STA for the min_ff_n40C_1v95 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/min_ff_n40C_1v95/sta.log'[/repr.filename]…
+Starting STA for the max_tt_025C_1v80 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/max_tt_025C_1v80/sta.log'[/repr.filename]…
+Starting STA for the max_ss_100C_1v60 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/max_ss_100C_1v60/sta.log'[/repr.filename]…
+Finished STA for the min_ss_100C_1v60 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/min_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
+Finished STA for the max_ss_100C_1v60 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/max_ss_100C_1v60/filter_unannotated.log'[/repr.filename]…
+Finished STA for the min_ff_n40C_1v95 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/min_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
+Starting STA for the max_ff_n40C_1v95 timing corner…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/max_ff_n40C_1v95/sta.log'[/repr.filename]…
+Finished STA for the max_tt_025C_1v80 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/max_tt_025C_1v80/filter_unannotated.log'[/repr.filename]…
+Finished STA for the max_ff_n40C_1v95 timing corner.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/57-openroad-stapostpnr/max_ff_n40C_1v95/filter_unannotated.log'[/repr.filename]…
+Running 'OpenROAD.IRDropReport' at 'runs/TraceGuard_Final/58-openroad-irdropreport'…
+'VSRC_LOC_FILES' was not given a value, which may make the results of IR drop analysis inaccurate. If you are not integrating a top-level chip for manufacture, you may ignore this warning, otherwise, see the documentation for 'VSRC_LOC_FILES'.
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/58-openroad-irdropreport/openroad-irdropreport.log'[/repr.filename]…
++ analyze_power_grid -net vccd1 -voltage_file /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/58-openroad-irdropreport/net-vccd1.csv
+[INFO PSM-0040] All shapes on net vccd1 are connected.
+########## IR report #################
+Net              : vccd1
+Corner           : nom_ss_100C_1v60
+Total power      : 4.17e-03 W
+Supply voltage   : 1.60e+00 V
+Worstcase voltage: 1.60e+00 V
+Average voltage  : 1.60e+00 V
+Average IR drop  : 1.35e-05 V
+Worstcase IR drop: 1.15e-04 V
+Percentage drop  : 0.01 %
+######################################
++ analyze_power_grid -net vssd1 -voltage_file /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/58-openroad-irdropreport/net-vssd1.csv
+[INFO PSM-0040] All shapes on net vssd1 are connected.
+########## IR report #################
+Net              : vssd1
+Corner           : nom_ss_100C_1v60
+Total power      : 4.17e-03 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 1.31e-04 V
+Average voltage  : 1.35e-05 V
+Average IR drop  : 1.35e-05 V
+Worstcase IR drop: 1.31e-04 V
+Percentage drop  : 0.01 %
+######################################
+
+Running 'Magic.StreamOut' at 'runs/TraceGuard_Final/59-magic-streamout'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/59-magic-streamout/magic-streamout.log'[/repr.filename]…
+Running 'KLayout.StreamOut' at 'runs/TraceGuard_Final/60-klayout-streamout'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/60-klayout-streamout/klayout-streamout.log'[/repr.filename]…
+Running 'KLayout.Render' at 'runs/TraceGuard_Final/61-klayout-render'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/61-klayout-render/klayout-render.log'[/repr.filename]…
+Running 'Magic.WriteLEF' at 'runs/TraceGuard_Final/62-magic-writelef'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/62-magic-writelef/magic-writelef.log'[/repr.filename]…
+Running 'Odb.CheckDesignAntennaProperties' at 'runs/TraceGuard_Final/63-odb-checkdesignantennaproperties'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/63-odb-checkdesignantennaproperties/odb-checkdesignantennaproperties.log'[/repr.filename]…
+Cell 'project_macro' has (38) input pin(s) without antenna gate information. They might not be connected to a gate.
+Running 'KLayout.XOR' at 'runs/TraceGuard_Final/64-klayout-xor'…
+Running XOR with 4 threads…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/64-klayout-xor/klayout-xor.log'[/repr.filename]…
+Running 'Checker.XOR' at 'runs/TraceGuard_Final/65-checker-xor'…
+Check for XOR differences clear.
+Running 'Magic.DRC' at 'runs/TraceGuard_Final/66-magic-drc'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/66-magic-drc/magic-drc.log'[/repr.filename]…
+Running 'KLayout.DRC' at 'runs/TraceGuard_Final/67-klayout-drc'…
+Running KLayout DRC with 4 threads…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/67-klayout-drc/klayout-drc.log'[/repr.filename]…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/67-klayout-drc/xml_drc_report_to_json.log'[/repr.filename]…
+Running 'Checker.MagicDRC' at 'runs/TraceGuard_Final/68-checker-magicdrc'…
+Check for Magic DRC errors clear.
+Running 'Checker.KLayoutDRC' at 'runs/TraceGuard_Final/69-checker-klayoutdrc'…
+Check for KLayout DRC errors clear.
+Running 'Magic.SpiceExtraction' at 'runs/TraceGuard_Final/70-magic-spiceextraction'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/70-magic-spiceextraction/magic-spiceextraction.log'[/repr.filename]…
+Running 'Checker.IllegalOverlap' at 'runs/TraceGuard_Final/71-checker-illegaloverlap'…
+Check for Magic Illegal Overlap errors clear.
+Running 'Netgen.LVS' at 'runs/TraceGuard_Final/72-netgen-lvs'…
+Logging subprocess to [repr.filename]'runs/TraceGuard_Final/72-netgen-lvs/netgen-lvs.log'[/repr.filename]…
+Running 'Checker.LVS' at 'runs/TraceGuard_Final/73-checker-lvs'…
+Check for LVS errors clear.
+Gating variable for step 'Yosys.EQY' set to 'False'- the step will be skipped.
+Skipping step 'Equivalence Check'…
+Running 'Checker.SetupViolations' at 'runs/TraceGuard_Final/74-checker-setupviolations'…
+No setup violations found
+Running 'Checker.HoldViolations' at 'runs/TraceGuard_Final/75-checker-holdviolations'…
+No hold violations found
+Running 'Checker.MaxSlewViolations' at 'runs/TraceGuard_Final/76-checker-maxslewviolations'…
+No max slew violations found
+Running 'Checker.MaxCapViolations' at 'runs/TraceGuard_Final/77-checker-maxcapviolations'…
+No max cap violations found
+Running 'Misc.ReportManufacturability' at 'runs/TraceGuard_Final/78-misc-reportmanufacturability'…
+Saving views to '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/final'…
+Flow complete.

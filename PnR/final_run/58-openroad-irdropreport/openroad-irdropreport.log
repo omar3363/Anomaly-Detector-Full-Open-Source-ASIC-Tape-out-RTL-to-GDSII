@@ -1,0 +1,38 @@
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/55-odb-cellfrequencytables/project_macro.odb'…
+Reading design constraints file at '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/pnr.sdc'…
+[INFO]: Setting clock latency range: 0.32 : 4.48
+[INFO]: Setting max input delay to: 8.90
+[INFO]: Setting min input delay to: 5.20
+[INFO]: Setting max output delay to: 31.71
+[INFO]: Setting min output delay to: 24.72
+[INFO] Using voltage extracted from lib (1.6000000000V) for power nets and 0V for ground nets…
+%OL_CREATE_REPORT irdrop.rpt
++ analyze_power_grid -net vccd1 -voltage_file /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/58-openroad-irdropreport/net-vccd1.csv
+[INFO PSM-0040] All shapes on net vccd1 are connected.
+########## IR report #################
+Net              : vccd1
+Corner           : nom_ss_100C_1v60
+Total power      : 4.17e-03 W
+Supply voltage   : 1.60e+00 V
+Worstcase voltage: 1.60e+00 V
+Average voltage  : 1.60e+00 V
+Average IR drop  : 1.35e-05 V
+Worstcase IR drop: 1.15e-04 V
+Percentage drop  : 0.01 %
+######################################
++ analyze_power_grid -net vssd1 -voltage_file /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/58-openroad-irdropreport/net-vssd1.csv
+[INFO PSM-0040] All shapes on net vssd1 are connected.
+########## IR report #################
+Net              : vssd1
+Corner           : nom_ss_100C_1v60
+Total power      : 4.17e-03 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 1.31e-04 V
+Average voltage  : 1.35e-05 V
+Average IR drop  : 1.35e-05 V
+Worstcase IR drop: 1.31e-04 V
+Percentage drop  : 0.01 %
+######################################
+%OL_END_REPORT

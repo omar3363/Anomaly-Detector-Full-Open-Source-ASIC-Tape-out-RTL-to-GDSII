@@ -1,0 +1,44 @@
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/auc/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/1-odb-fuzzydiodeplacement/project_macro.odb'…
+Reading design constraints file at '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/pnr.sdc'…
+[INFO]: Setting clock latency range: 0.32 : 4.48
+[INFO]: Setting max input delay to: 8.90
+[INFO]: Setting min input delay to: 5.20
+[INFO]: Setting max output delay to: 31.71
+[INFO]: Setting min output delay to: 24.72
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement      10581.7 u
+average displacement        0.2 u
+max displacement            6.9 u
+original HPWL          703354.9 u
+legalized HPWL         712663.0 u
+delta HPWL                    1 %
+
+[INFO DPL-0020] Mirrored 7694 instances
+[INFO DPL-0021] HPWL before          712663.0 u
+[INFO DPL-0022] HPWL after           704292.1 u
+[INFO DPL-0023] HPWL delta               -1.2 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 51576 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               742    2785.17
+  Tap cell                              12495   15633.74
+  Antenna cell                          13087   32748.91
+  Buffer                                 3599   14620.27
+  Clock buffer                            683    8560.71
+  Timing Repair Buffer                    785    8645.79
+  Inverter                                634    2473.62
+  Clock inverter                           81     893.36
+  Sequential cell                        3420   78255.05
+  Multi-Input combinational cell         8736   83487.57
+  Total                                 44262  248104.20
+Writing OpenROAD database to '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/2-openroad-detailedplacement/project_macro.odb'…
+Writing netlist to '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/2-openroad-detailedplacement/project_macro.nl.v'…
+Writing powered netlist to '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/2-openroad-detailedplacement/project_macro.pnl.v'…
+Writing layout to '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/2-openroad-detailedplacement/project_macro.def'…
+Writing timing constraints to '/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/43-odb-heuristicdiodeinsertion/2-openroad-detailedplacement/project_macro.sdc'…

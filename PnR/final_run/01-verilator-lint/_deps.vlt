@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/tmp/27f5a3867ef444878755d302cf1fe0e4.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/tmp/27f5a3867ef444878755d302cf1fe0e4.bb.v"

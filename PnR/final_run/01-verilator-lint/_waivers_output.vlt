@@ -1,0 +1,67 @@
+// DESCRIPTION: Verilator output: Waivers generated with --waiver-output
+
+`verilator_config
+
+// Below are suggested waivers. You have three options:
+//   1. Fix the reason for the linter warning in the Verilog sources
+//   2. Keep the waiver permanently if you are sure it is okay
+//   3. Keep the waiver temporarily to suppress the output
+
+// lint_off -rule PINCONNECTEMPTY -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Top.v" -match "Instance pin connected by name with empty reference: 'busy'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Top.v" -match "Instance pin connected by name with empty reference: 'mode_out'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Top.v" -match "Instance pin connected by name with empty reference: 'max_possible'*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v" -match "Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'rx_clk_cnt' generates 16 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v" -match "Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'rx_clk_cnt' generates 16 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v" -match "Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'rx_clk_cnt' generates 16 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v" -match "Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'tx_clk_cnt' generates 16 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v" -match "Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'tx_clk_cnt' generates 16 bits.*"
+
+// lint_off -rule WIDTHEXPAND -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v" -match "Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'tx_clk_cnt' generates 16 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Bit extraction of array[15:0] requires 4 bit index, not 5 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Bit extraction of array[15:0] requires 4 bit index, not 5 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Bit extraction of array[15:0] requires 4 bit index, not 5 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Bit extraction of array[15:0] requires 4 bit index, not 5 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Bit extraction of array[15:0] requires 4 bit index, not 5 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Bit extraction of array[15:0] requires 4 bit index, not 5 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM.v" -match "Bit extraction of array[16:0] requires 5 bit index, not 9 bits.*"
+
+// lint_off -rule WIDTHTRUNC -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM.v" -match "Bit extraction of array[16:0] requires 5 bit index, not 9 bits.*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/project_macro.v" -match "Signal is not used: 'por_n'*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/project_macro.v" -match "Bits of signal are not used: 'gpio_bot_in'[14:1]*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/project_macro.v" -match "Signal is not used: 'gpio_rt_in'*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/project_macro.v" -match "Signal is not used: 'gpio_top_in'*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Top.v" -match "Signal is not driven, nor used: 'win_size_wr'*"
+
+// lint_off -rule UNUSEDPARAM -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/AC_match_engine.v" -match "Parameter is not used: 'AC_MAX_WIN'*"
+
+// lint_off -rule UNUSEDPARAM -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Control_FSM.v" -match "Parameter is not used: 'FSM_CLK_FREQ'*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Score_threshold.v" -match "Bits of signal are not used: 'mult_val_full'[31:16]*"
+
+// lint_off -rule UNUSEDPARAM -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Sliding_window.v" -match "Parameter is not used: 'SLIDE_MAX_WIN'*"
+
+// lint_off -rule UNUSEDPARAM -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Parameter is not used: 'SRAM_MAX_PATTERNS'*"
+
+// lint_off -rule UNUSEDPARAM -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Parameter is not used: 'SRAM_MAX_PAT_LEN'*"
+
+// lint_off -rule UNUSEDPARAM -file "*/home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v" -match "Parameter is not used: 'SRAM_S_FETCH_TOK'*"
+

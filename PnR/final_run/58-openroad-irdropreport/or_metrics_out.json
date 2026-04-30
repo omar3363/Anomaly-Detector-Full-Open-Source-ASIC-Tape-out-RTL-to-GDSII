@@ -1,0 +1,11 @@
+{
+	"design_powergrid__voltage__worst__net:vccd1__corner:nom_ss_100C_1v60": 1.59988,
+	"design_powergrid__drop__average__net:vccd1__corner:nom_ss_100C_1v60": 1.59999,
+	"design_powergrid__drop__worst__net:vccd1__corner:nom_ss_100C_1v60": 0.000115126,
+	"design_powergrid__voltage__worst__net:vssd1__corner:nom_ss_100C_1v60": 0.000131292,
+	"design_powergrid__drop__average__net:vssd1__corner:nom_ss_100C_1v60": 1.35016e-05,
+	"design_powergrid__drop__worst__net:vssd1__corner:nom_ss_100C_1v60": 0.000131292,
+	"flow__warnings__count": 0,
+	"flow__errors__count": 0,
+	"flow__warnings__type_count": 0
+}

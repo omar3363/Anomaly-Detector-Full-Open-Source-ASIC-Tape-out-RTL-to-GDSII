@@ -1,0 +1,683 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+Startpoint: _28718_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: gpio_bot_out[1] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  4.480000    4.480000   clock source latency
+     1    0.066866    0.650000    0.000000    4.480000 ^ clk (in)
+                                                         clk (net)
+                      0.666168    0.008650    4.488650 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     4    0.059931    0.127171    0.554931    5.043581 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.127216    0.002450    5.046031 ^ clkbuf_2_0_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     8    0.086777    0.244393    0.416251    5.462281 ^ clkbuf_2_0_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_2_0_0_clk (net)
+                      0.244469    0.004376    5.466657 ^ clkbuf_5_1_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     8    0.085157    0.240260    0.471935    5.938592 ^ clkbuf_5_1_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_5_1_0_clk (net)
+                      0.240260    0.000034    5.938626 ^ clkbuf_leaf_361_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     9    0.024449    0.094344    0.346410    6.285036 ^ clkbuf_leaf_361_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_leaf_361_clk (net)
+                      0.094344    0.000045    6.285081 ^ _28718_/CLK (sky130_fd_sc_hd__dfstp_2)
+     2    0.004840    0.079716    1.232413    7.517494 ^ _28718_/Q (sky130_fd_sc_hd__dfstp_2)
+                                                         my_core.u_uart_trx.uart_tx (net)
+                      0.079716    0.000011    7.517505 ^ _29171_/A (sky130_fd_sc_hd__buf_2)
+     1    0.034390    0.273325    0.372292    7.889797 ^ _29171_/X (sky130_fd_sc_hd__buf_2)
+                                                         net3 (net)
+                      0.273372    0.003197    7.892994 ^ output3/A (sky130_fd_sc_hd__buf_4)
+     1    0.009878    0.070080    0.313232    8.206226 ^ output3/X (sky130_fd_sc_hd__buf_4)
+                                                         net475 (net)
+                      0.070080    0.000028    8.206254 ^ wire475/A (sky130_fd_sc_hd__buf_12)
+     1    0.190986    0.340921    0.413623    8.619877 ^ wire475/X (sky130_fd_sc_hd__buf_12)
+                                                         gpio_bot_out[1] (net)
+                      0.340921    0.001337    8.621213 ^ gpio_bot_out[1] (out)
+                                              8.621213   data arrival time
+
+                                 50.000000   50.000000   clock clk (rise edge)
+                                  0.320000   50.320000   clock network delay (propagated)
+                                 -0.100000   50.220001   clock uncertainty
+                                  0.000000   50.220001   clock reconvergence pessimism
+                                -31.709999   18.510000   output external delay
+                                             18.510000   data required time
+---------------------------------------------------------------------------------------------
+                                             18.510000   data required time
+                                             -8.621213   data arrival time
+---------------------------------------------------------------------------------------------
+                                              9.888788   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_ss_100C_1v60 Corner ===================================
+
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+_20726_/A1                              0.750000    0.949563   -0.199563 (VIOLATED)
+_20743_/A1                              0.750000    0.949563   -0.199563 (VIOLATED)
+_20691_/A1                              0.750000    0.949563   -0.199563 (VIOLATED)
+_20761_/A1                              0.750000    0.949562   -0.199562 (VIOLATED)
+_20657_/A1                              0.750000    0.949560   -0.199560 (VIOLATED)
+_20708_/A1                              0.750000    0.949560   -0.199560 (VIOLATED)
+_20674_/A1                              0.750000    0.949559   -0.199559 (VIOLATED)
+_20639_/A1                              0.750000    0.949558   -0.199558 (VIOLATED)
+_20622_/A1                              0.750000    0.949557   -0.199557 (VIOLATED)
+_20778_/A1                              0.750000    0.949557   -0.199557 (VIOLATED)
+_22627_/A0                              0.750000    0.949557   -0.199557 (VIOLATED)
+_22647_/A0                              0.750000    0.949557   -0.199557 (VIOLATED)
+_22665_/A1                              0.750000    0.949557   -0.199557 (VIOLATED)
+fanout562/X                             0.750000    0.949557   -0.199557 (VIOLATED)
+_20620_/A1                              0.750000    0.926289   -0.176289 (VIOLATED)
+_20637_/A1                              0.750000    0.926289   -0.176289 (VIOLATED)
+_20672_/A1                              0.750000    0.926288   -0.176288 (VIOLATED)
+_20689_/A1                              0.750000    0.926287   -0.176287 (VIOLATED)
+_20706_/A1                              0.750000    0.926287   -0.176287 (VIOLATED)
+_20655_/A1                              0.750000    0.926287   -0.176287 (VIOLATED)
+_20724_/A1                              0.750000    0.926286   -0.176286 (VIOLATED)
+_20741_/A1                              0.750000    0.926286   -0.176286 (VIOLATED)
+_20759_/A1                              0.750000    0.926286   -0.176286 (VIOLATED)
+_20776_/A1                              0.750000    0.926286   -0.176286 (VIOLATED)
+_22625_/A0                              0.750000    0.926286   -0.176286 (VIOLATED)
+_22645_/A0                              0.750000    0.926286   -0.176286 (VIOLATED)
+_22663_/A1                              0.750000    0.926286   -0.176286 (VIOLATED)
+fanout567/X                             0.750000    0.926286   -0.176286 (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 555 unannotated drivers.
+ gpio_bot_in[10]
+ gpio_bot_in[11]
+ gpio_bot_in[12]
+ gpio_bot_in[13]
+ gpio_bot_in[14]
+ gpio_bot_in[1]
+ gpio_bot_in[2]
+ gpio_bot_in[3]
+ gpio_bot_in[4]
+ gpio_bot_in[5]
+ gpio_bot_in[6]
+ gpio_bot_in[7]
+ gpio_bot_in[8]
+ gpio_bot_in[9]
+ gpio_rt_in[0]
+ gpio_rt_in[1]
+ gpio_rt_in[2]
+ gpio_rt_in[3]
+ gpio_rt_in[4]
+ gpio_rt_in[5]
+ gpio_rt_in[6]
+ gpio_rt_in[7]
+ gpio_rt_in[8]
+ gpio_top_in[0]
+ gpio_top_in[10]
+ gpio_top_in[11]
+ gpio_top_in[12]
+ gpio_top_in[13]
+ gpio_top_in[1]
+ gpio_top_in[2]
+ gpio_top_in[3]
+ gpio_top_in[4]
+ gpio_top_in[5]
+ gpio_top_in[6]
+ gpio_top_in[7]
+ gpio_top_in[8]
+ gpio_top_in[9]
+ por_n
+ clkload0/Y
+ clkload1/Y
+ clkload10/Y
+ clkload100/X
+ clkload101/X
+ clkload102/X
+ clkload103/X
+ clkload104/X
+ clkload105/X
+ clkload106/X
+ clkload107/Y
+ clkload108/X
+ clkload109/X
+ clkload11/Y
+ clkload110/X
+ clkload111/X
+ clkload112/X
+ clkload113/X
+ clkload114/X
+ clkload115/X
+ clkload116/X
+ clkload117/X
+ clkload118/X
+ clkload119/X
+ clkload12/Y
+ clkload120/X
+ clkload121/X
+ clkload122/X
+ clkload123/X
+ clkload124/X
+ clkload125/Y
+ clkload126/Y
+ clkload127/X
+ clkload128/Y
+ clkload129/Y
+ clkload13/Y
+ clkload130/Y
+ clkload131/X
+ clkload132/X
+ clkload133/Y
+ clkload134/X
+ clkload135/X
+ clkload136/X
+ clkload137/Y
+ clkload138/X
+ clkload139/X
+ clkload14/X
+ clkload140/X
+ clkload141/X
+ clkload142/X
+ clkload143/X
+ clkload144/X
+ clkload145/X
+ clkload146/X
+ clkload147/Y
+ clkload148/Y
+ clkload149/X
+ clkload15/Y
+ clkload150/Y
+ clkload151/Y
+ clkload152/Y
+ clkload153/X
+ clkload154/X
+ clkload155/Y
+ clkload156/Y
+ clkload157/Y
+ clkload158/Y
+ clkload159/X
+ clkload16/Y
+ clkload160/X
+ clkload161/X
+ clkload162/X
+ clkload163/X
+ clkload164/Y
+ clkload165/X
+ clkload166/X
+ clkload167/X
+ clkload168/Y
+ clkload169/X
+ clkload17/Y
+ clkload170/Y
+ clkload171/X
+ clkload172/X
+ clkload173/X
+ clkload174/X
+ clkload175/Y
+ clkload176/X
+ clkload177/Y
+ clkload178/Y
+ clkload179/Y
+ clkload18/Y
+ clkload180/X
+ clkload181/X
+ clkload182/X
+ clkload183/X
+ clkload184/X
+ clkload185/X
+ clkload186/X
+ clkload187/Y
+ clkload188/Y
+ clkload189/X
+ clkload19/X
+ clkload190/X
+ clkload191/X
+ clkload192/X
+ clkload193/X
+ clkload194/X
+ clkload195/X
+ clkload196/X
+ clkload197/X
+ clkload198/X
+ clkload199/X
+ clkload2/Y
+ clkload20/X
+ clkload200/Y
+ clkload201/X
+ clkload202/X
+ clkload203/Y
+ clkload204/X
+ clkload205/X
+ clkload206/X
+ clkload207/X
+ clkload208/Y
+ clkload209/X
+ clkload21/Y
+ clkload210/X
+ clkload211/X
+ clkload212/X
+ clkload213/Y
+ clkload214/X
+ clkload215/X
+ clkload216/X
+ clkload217/X
+ clkload218/X
+ clkload219/X
+ clkload22/Y
+ clkload220/X
+ clkload221/X
+ clkload222/Y
+ clkload223/X
+ clkload224/X
+ clkload225/X
+ clkload226/X
+ clkload227/X
+ clkload228/X
+ clkload229/X
+ clkload23/Y
+ clkload230/Y
+ clkload231/Y
+ clkload232/Y
+ clkload233/X
+ clkload234/X
+ clkload235/X
+ clkload236/X
+ clkload237/X
+ clkload238/X
+ clkload239/X
+ clkload24/Y
+ clkload240/X
+ clkload241/X
+ clkload242/X
+ clkload243/X
+ clkload244/X
+ clkload245/X
+ clkload246/X
+ clkload247/X
+ clkload248/X
+ clkload249/X
+ clkload25/Y
+ clkload250/X
+ clkload251/X
+ clkload252/X
+ clkload253/Y
+ clkload254/X
+ clkload255/X
+ clkload256/X
+ clkload257/X
+ clkload258/X
+ clkload259/X
+ clkload26/Y
+ clkload260/X
+ clkload261/X
+ clkload262/X
+ clkload263/X
+ clkload264/X
+ clkload265/X
+ clkload266/X
+ clkload267/X
+ clkload268/Y
+ clkload269/X
+ clkload27/Y
+ clkload270/X
+ clkload271/Y
+ clkload272/X
+ clkload273/X
+ clkload274/X
+ clkload275/X
+ clkload276/X
+ clkload277/X
+ clkload278/X
+ clkload279/X
+ clkload28/X
+ clkload280/X
+ clkload281/X
+ clkload282/X
+ clkload283/X
+ clkload284/X
+ clkload285/X
+ clkload286/X
+ clkload287/X
+ clkload288/X
+ clkload289/X
+ clkload29/X
+ clkload290/X
+ clkload291/Y
+ clkload292/X
+ clkload293/Y
+ clkload294/X
+ clkload295/X
+ clkload296/Y
+ clkload297/X
+ clkload298/X
+ clkload299/X
+ clkload3/Y
+ clkload30/X
+ clkload300/X
+ clkload301/X
+ clkload302/X
+ clkload303/X
+ clkload304/X
+ clkload305/X
+ clkload306/X
+ clkload307/X
+ clkload308/X
+ clkload309/X
+ clkload31/X
+ clkload310/X
+ clkload311/X
+ clkload312/Y
+ clkload313/X
+ clkload314/X
+ clkload315/Y
+ clkload316/Y
+ clkload317/X
+ clkload318/X
+ clkload319/X
+ clkload32/X
+ clkload320/X
+ clkload321/X
+ clkload322/X
+ clkload323/X
+ clkload324/X
+ clkload325/X
+ clkload326/X
+ clkload327/X
+ clkload328/X
+ clkload329/X
+ clkload33/X
+ clkload330/X
+ clkload331/Y
+ clkload332/Y
+ clkload333/X
+ clkload334/X
+ clkload335/Y
+ clkload336/X
+ clkload337/X
+ clkload338/X
+ clkload339/X
+ clkload34/X
+ clkload340/Y
+ clkload341/X
+ clkload342/Y
+ clkload343/X
+ clkload35/Y
+ clkload36/X
+ clkload37/X
+ clkload38/X
+ clkload39/X
+ clkload4/Y
+ clkload40/X
+ clkload41/Y
+ clkload42/X
+ clkload43/X
+ clkload44/Y
+ clkload45/X
+ clkload46/X
+ clkload47/X
+ clkload48/X
+ clkload49/X
+ clkload5/Y
+ clkload50/X
+ clkload51/X
+ clkload52/Y
+ clkload53/X
+ clkload54/X
+ clkload55/X
+ clkload56/X
+ clkload57/X
+ clkload58/X
+ clkload59/Y
+ clkload6/Y
+ clkload60/X
+ clkload61/X
+ clkload62/X
+ clkload63/X
+ clkload64/X
+ clkload65/X
+ clkload66/X
+ clkload67/Y
+ clkload68/X
+ clkload69/X
+ clkload7/X
+ clkload70/Y
+ clkload71/X
+ clkload72/X
+ clkload73/X
+ clkload74/X
+ clkload75/X
+ clkload76/X
+ clkload77/X
+ clkload78/X
+ clkload79/X
+ clkload8/Y
+ clkload80/X
+ clkload81/X
+ clkload82/X
+ clkload83/X
+ clkload84/X
+ clkload85/X
+ clkload86/Y
+ clkload87/X
+ clkload88/X
+ clkload89/X
+ clkload9/Y
+ clkload90/X
+ clkload91/X
+ clkload92/X
+ clkload93/X
+ clkload94/X
+ clkload95/Y
+ clkload96/X
+ clkload97/X
+ clkload98/X
+ clkload99/X
+ project_macro/HI
+ project_macro_782/HI
+ project_macro_783/HI
+ project_macro_784/HI
+ project_macro_785/HI
+ project_macro_786/HI
+ project_macro_787/HI
+ project_macro_788/HI
+ project_macro_789/HI
+ project_macro_790/HI
+ project_macro_791/HI
+ project_macro_792/HI
+ project_macro_793/HI
+ project_macro_794/HI
+ project_macro_795/HI
+ project_macro_796/HI
+ project_macro_797/HI
+ project_macro_798/HI
+ project_macro_799/HI
+ project_macro_800/HI
+ project_macro_801/HI
+ project_macro_802/HI
+ project_macro_803/HI
+ project_macro_804/HI
+ project_macro_805/HI
+ project_macro_806/HI
+ project_macro_807/HI
+ project_macro_808/HI
+ project_macro_809/HI
+ project_macro_810/HI
+ project_macro_811/HI
+ project_macro_812/HI
+ project_macro_813/HI
+ project_macro_814/HI
+ project_macro_815/HI
+ project_macro_816/HI
+ project_macro_817/HI
+ project_macro_818/HI
+ project_macro_819/HI
+ project_macro_820/HI
+ project_macro_821/HI
+ project_macro_822/HI
+ project_macro_823/HI
+ project_macro_824/HI
+ project_macro_825/HI
+ project_macro_826/HI
+ project_macro_827/HI
+ project_macro_828/HI
+ project_macro_829/HI
+ project_macro_830/HI
+ project_macro_831/HI
+ project_macro_832/HI
+ project_macro_833/HI
+ project_macro_834/HI
+ project_macro_835/HI
+ project_macro_836/HI
+ project_macro_837/HI
+ project_macro_838/HI
+ project_macro_839/HI
+ project_macro_840/HI
+ project_macro_841/HI
+ project_macro_842/HI
+ project_macro_843/HI
+ project_macro_844/HI
+ project_macro_845/HI
+ project_macro_846/HI
+ project_macro_847/HI
+ project_macro_848/HI
+ project_macro_849/HI
+ project_macro_850/HI
+ project_macro_851/HI
+ project_macro_852/HI
+ project_macro_853/HI
+ project_macro_854/HI
+ project_macro_855/HI
+ project_macro_856/HI
+ project_macro_857/LO
+ project_macro_858/LO
+ project_macro_859/LO
+ project_macro_860/LO
+ project_macro_861/LO
+ project_macro_862/LO
+ project_macro_863/LO
+ project_macro_864/LO
+ project_macro_865/LO
+ project_macro_866/LO
+ project_macro_867/LO
+ project_macro_868/LO
+ project_macro_869/LO
+ project_macro_870/LO
+ project_macro_871/LO
+ project_macro_872/LO
+ project_macro_873/LO
+ project_macro_874/LO
+ project_macro_875/LO
+ project_macro_876/LO
+ project_macro_877/LO
+ project_macro_878/LO
+ project_macro_879/LO
+ project_macro_880/LO
+ project_macro_881/LO
+ project_macro_882/LO
+ project_macro_883/LO
+ project_macro_884/LO
+ project_macro_885/LO
+ project_macro_886/LO
+ project_macro_887/LO
+ project_macro_888/LO
+ project_macro_889/LO
+ project_macro_890/LO
+ project_macro_891/LO
+ project_macro_892/LO
+ project_macro_893/LO
+ project_macro_894/LO
+ project_macro_895/LO
+ project_macro_896/LO
+ project_macro_897/LO
+ project_macro_898/LO
+ project_macro_899/LO
+ project_macro_900/LO
+ project_macro_901/LO
+ project_macro_902/LO
+ project_macro_903/LO
+ project_macro_904/LO
+ project_macro_905/LO
+ project_macro_906/LO
+ project_macro_907/LO
+ project_macro_908/LO
+ project_macro_909/LO
+ project_macro_910/LO
+ project_macro_911/LO
+ project_macro_912/LO
+ project_macro_913/LO
+ project_macro_914/LO
+ project_macro_915/LO
+ project_macro_916/LO
+ project_macro_917/LO
+ project_macro_918/LO
+ project_macro_919/LO
+ project_macro_920/LO
+ project_macro_921/LO
+ project_macro_922/LO
+ project_macro_923/LO
+ project_macro_924/LO
+ project_macro_925/LO
+ project_macro_926/LO
+ project_macro_927/LO
+ project_macro_928/LO
+ project_macro_929/LO
+ project_macro_930/LO
+ project_macro_931/LO
+ project_macro_932/LO
+ project_macro_933/LO
+ project_macro_934/LO
+ project_macro_935/LO
+ project_macro_936/LO
+ project_macro_937/LO
+ project_macro_938/LO
+ project_macro_939/LO
+ project_macro_940/LO
+ project_macro_941/LO
+ project_macro_942/LO
+ project_macro_943/LO
+ project_macro_944/LO
+ project_macro_945/LO
+ project_macro_946/LO
+ project_macro_947/LO
+ project_macro_948/LO
+ project_macro_949/LO
+ project_macro_950/LO
+ project_macro_951/LO
+ project_macro_952/LO
+ project_macro_953/LO
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 28
+Writing metric design__max_slew_violation__count__corner:nom_ss_100C_1v60: 28
+max fanout violation count 0
+Writing metric design__max_fanout_violation__count__corner:nom_ss_100C_1v60: 0
+max cap violation count 0
+Writing metric design__max_cap_violation__count__corner:nom_ss_100C_1v60: 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 2 input ports missing set_input_delay.
+  por_n
+  reset_n

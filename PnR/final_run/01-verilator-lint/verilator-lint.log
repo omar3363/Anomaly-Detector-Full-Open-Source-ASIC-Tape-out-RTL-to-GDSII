@@ -1,0 +1,126 @@
+%Warning-PINCONNECTEMPTY: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Top.v:112:73: Instance pin connected by name with empty reference: 'busy'
+  112 |         .wr_en(sram_wr_en), .rd_en(sram_rd_en), .data_out(sram_rdata), .busy()
+      |                                                                         ^~~~
+                          ... For warning description see https://verilator.org/warn/PINCONNECTEMPTY?v=5.044
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and lint_on around source to disable this message.
+%Warning-PINCONNECTEMPTY: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Top.v:147:10: Instance pin connected by name with empty reference: 'mode_out'
+  147 |         .mode_out(), .transition_log(unused_trans_log)
+      |          ^~~~~~~~
+%Warning-PINCONNECTEMPTY: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Top.v:159:56: Instance pin connected by name with empty reference: 'max_possible'
+  159 |         .table_ready(tbl_rdy), .building(bld_active), .max_possible(), 
+      |                                                        ^~~~~~~~~~~~
+%Warning-WIDTHEXPAND: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v:79:36: Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'rx_clk_cnt' generates 16 bits.
+                                                                                                                              : ... note: In instance 'project_macro.my_core.u_uart_trx'
+   79 |                     if (rx_clk_cnt == (CLKS_PER_BIT / 2)) begin
+      |                                    ^~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.044
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v:86:36: Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'rx_clk_cnt' generates 16 bits.
+                                                                                                                              : ... note: In instance 'project_macro.my_core.u_uart_trx'
+   86 |                     if (rx_clk_cnt == CLKS_PER_BIT - 1) begin
+      |                                    ^~
+%Warning-WIDTHEXPAND: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v:94:36: Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'rx_clk_cnt' generates 16 bits.
+                                                                                                                              : ... note: In instance 'project_macro.my_core.u_uart_trx'
+   94 |                     if (rx_clk_cnt == CLKS_PER_BIT - 1) begin
+      |                                    ^~
+%Warning-WIDTHEXPAND: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v:156:36: Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'tx_clk_cnt' generates 16 bits.
+                                                                                                                               : ... note: In instance 'project_macro.my_core.u_uart_trx'
+  156 |                     if (tx_clk_cnt == CLKS_PER_BIT - 1) begin
+      |                                    ^~
+%Warning-WIDTHEXPAND: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v:163:36: Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'tx_clk_cnt' generates 16 bits.
+                                                                                                                               : ... note: In instance 'project_macro.my_core.u_uart_trx'
+  163 |                     if (tx_clk_cnt == CLKS_PER_BIT - 1) begin
+      |                                    ^~
+%Warning-WIDTHEXPAND: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/UART_transceiver.v:172:36: Operator EQ expects 32 or 25 bits on the LHS, but LHS's VARREF 'tx_clk_cnt' generates 16 bits.
+                                                                                                                               : ... note: In instance 'project_macro.my_core.u_uart_trx'
+  172 |                     if (tx_clk_cnt == CLKS_PER_BIT - 1) begin
+      |                                    ^~
+%Warning-WIDTHTRUNC: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:134:33: Bit extraction of array[15:0] requires 4 bit index, not 5 bits.
+                                                                                                                             : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+  134 |                         match_fn[cur_s]  <= 1'b0;
+      |                                 ^
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.044
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:135:34: Bit extraction of array[15:0] requires 4 bit index, not 5 bits.
+                                                                                                                             : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+  135 |                         pat_id_fn[cur_s] <= 3'd0;
+      |                                  ^
+%Warning-WIDTHTRUNC: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:269:38: Bit extraction of array[15:0] requires 4 bit index, not 5 bits.
+                                                                                                                             : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+  269 |                     dff_addr <= {fail[cur_s][3:0], c_idx[3:0]};
+      |                                      ^
+%Warning-WIDTHTRUNC: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:279:29: Bit extraction of array[15:0] requires 4 bit index, not 5 bits.
+                                                                                                                             : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+  279 |                         fail[v] <= dff_rdata[3:0];
+      |                             ^
+%Warning-WIDTHTRUNC: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:281:37: Bit extraction of array[15:0] requires 4 bit index, not 5 bits.
+                                                                                                                             : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+  281 |                             match_fn[v]  <= 1'b1;
+      |                                     ^
+%Warning-WIDTHTRUNC: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:282:38: Bit extraction of array[15:0] requires 4 bit index, not 5 bits.
+                                                                                                                             : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+  282 |                             pat_id_fn[v] <= pat_id_fn[dff_rdata[3:0]];
+      |                                      ^
+%Warning-WIDTHTRUNC: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM.v:39:29: Bit extraction of array[16:0] requires 5 bit index, not 9 bits.
+                                                                                                                 : ... note: In instance 'project_macro.my_core.u_pattern_sram'
+   39 |                 pattern_regs[addr] <= data_in;
+      |                             ^
+%Warning-WIDTHTRUNC: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM.v:45:45: Bit extraction of array[16:0] requires 5 bit index, not 9 bits.
+                                                                                                                 : ... note: In instance 'project_macro.my_core.u_pattern_sram'
+   45 |                     data_out <= pattern_regs[addr];
+      |                                             ^
+%Warning-UNUSEDSIGNAL: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/project_macro.v:54:24: Signal is not used: 'por_n'
+                                                                                                                            : ... note: In instance 'project_macro'
+   54 |     input  wire        por_n,
+      |                        ^~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.044
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/project_macro.v:57:24: Bits of signal are not used: 'gpio_bot_in'[14:1]
+                                                                                                                            : ... note: In instance 'project_macro'
+   57 |     input  wire [14:0] gpio_bot_in,
+      |                        ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/project_macro.v:63:24: Signal is not used: 'gpio_rt_in'
+                                                                                                                            : ... note: In instance 'project_macro'
+   63 |     input  wire [8:0]  gpio_rt_in,
+      |                        ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/project_macro.v:69:24: Signal is not used: 'gpio_top_in'
+                                                                                                                            : ... note: In instance 'project_macro'
+   69 |     input  wire [13:0] gpio_top_in,
+      |                        ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Top.v:53:27: Signal is not driven, nor used: 'win_size_wr'
+                                                                                                                  : ... note: In instance 'project_macro.my_core'
+   53 |     wire       thresh_wr, win_size_wr;
+      |                           ^~~~~~~~~~~
+%Warning-UNUSEDPARAM: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/AC_match_engine.v:3:15: Parameter is not used: 'AC_MAX_WIN'
+                                                                                                                            : ... note: In instance 'project_macro.my_core.u_ac_engine'
+    3 |     parameter AC_MAX_WIN     = 32,
+      |               ^~~~~~~~~~
+                      ... For warning description see https://verilator.org/warn/UNUSEDPARAM?v=5.044
+                      ... Use "/* verilator lint_off UNUSEDPARAM */" and lint_on around source to disable this message.
+%Warning-UNUSEDPARAM: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Control_FSM.v:2:15: Parameter is not used: 'FSM_CLK_FREQ'
+                                                                                                                        : ... note: In instance 'project_macro.my_core.u_ctrl_fsm'
+    2 |     parameter FSM_CLK_FREQ        = 25_000_000,
+      |               ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Score_threshold.v:55:17: Bits of signal are not used: 'mult_val_full'[31:16]
+                                                                                                                              : ... note: In instance 'project_macro.my_core.u_score_unit'
+   55 |     wire [31:0] mult_val_full   = match_count_ext * inv_table[eff_size];
+      |                 ^~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/Sliding_window.v:2:15: Parameter is not used: 'SLIDE_MAX_WIN'
+                                                                                                                           : ... note: In instance 'project_macro.my_core.u_sliding_window'
+    2 |     parameter SLIDE_MAX_WIN = 32
+      |               ^~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:3:15: Parameter is not used: 'SRAM_MAX_PATTERNS'
+                                                                                                                            : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+    3 |     parameter SRAM_MAX_PATTERNS = 1,   
+      |               ^~~~~~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:4:15: Parameter is not used: 'SRAM_MAX_PAT_LEN'
+                                                                                                                            : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+    4 |     parameter SRAM_MAX_PAT_LEN  = 15   
+      |               ^~~~~~~~~~~~~~~~
+%Warning-UNUSEDPARAM: /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/verilog/rtl/SRAM_controller.v:50:23: Parameter is not used: 'SRAM_S_FETCH_TOK'
+                                                                                                                             : ... note: In instance 'project_macro.my_core.u_sram_ctrl'
+   50 |                       SRAM_S_FETCH_TOK  = 20'h00008,
+      |                       ^~~~~~~~~~~~~~~~
+- V e r i l a t i o n   R e p o r t: Verilator 5.044 2026-01-01 rev v5.040
+- Verilator: Built from 3.735 MB sources in 461 modules, into 0.195 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.118 s (elab=0.023, cvt=0.045, bld=0.000); cpu 0.118 s on 1 threads; alloced 30.988 MB

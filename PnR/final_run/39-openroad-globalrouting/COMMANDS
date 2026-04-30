@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/auc/Projects/TraceGuard_X_Optimized_FF/openframe_multiproject/openlane/project_macro/runs/TraceGuard_Final/39-openroad-globalrouting/or_metrics_out.json /nix/store/dvl0axlikmchlnqgk5880gqkgnak5szw-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/openroad/grt.tcl
