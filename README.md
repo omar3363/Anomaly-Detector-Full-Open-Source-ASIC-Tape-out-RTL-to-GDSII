@@ -4,7 +4,7 @@
 
 ### Programmable Sequence-Based Anomaly Detection ASIC
 
-**AUC Silicon Sprint — Open-Source ASIC Design Competition**
+**AUC Silicon Sprint — Open-Source ASIC Design**
 
 [![Process](https://img.shields.io/badge/Process-SKY130%20Open%20PDK-blue?style=flat-square)](https://github.com/google/skywater-pdk)
 [![Area](https://img.shields.io/badge/Die%20Area-0.908%20mm²-green?style=flat-square)](#physical-design-results)
@@ -20,8 +20,9 @@
 > **"Teach it. Watch it. Trust it."**  
 > Adaptive Pattern Learning · Real-Time Anomaly Protection · Hardware Security in Silicon
 
-| Omar Ahmed Fouad | Ahmed Tawfiq | Omar Ahmed Abdelaty |
-|:---:|:---:|:---:|
+[**Omar Ahmed Fouad**](https://github.com/omar3363)  
+[**Ahmed Tawfiq**](https://github.com/tawfeek202)  
+[**Omar Ahmed Abdelaty**](https://github.com/OmarAhmed2772004)
 
 </div>
 
@@ -45,7 +46,6 @@
 - [Power Analysis](#power-analysis)
 - [Verification Summary](#verification-summary)
 - [Repository Structure](#repository-structure)
-- [How to Run](#how-to-run)
 
 ---
 
@@ -135,7 +135,8 @@ All three lanes (command, training, detection) are clock-gated by the control FS
 | `score_unit` | Decision Normalizer | Reciprocal-LUT scoring (0–255); threshold comparator |
 | `output_reg` | GPIO Driver | 4-cycle match hold; 5-byte UART response formatter |
 | `pattern_sram` | Pattern Memory | 17-word register file (valid + length + 15 chars) |
-| `RAM256_Banked` | Lookup Memory | 256×8 shared SRAM (goto-table during detect mode) |
+| `ram_wrapper` | Lookup Memory | 256×8 shared SRAM (goto-table during detect mode) |
+| `ram_rtl` | SRAM Model | RTL model of SRAM · 1-cycle read latency |
 
 ---
 
@@ -224,7 +225,7 @@ This single optimization is what makes the design viable within the 1 mm² silic
 
 Rather than instantiating two separate memories (one scratchpad for table build, one for runtime lookup), a single 256×8 SRAM is multiplexed at the top level. During the brief table-build phase it is owned by `sram_ctrl`; during steady-state detection it is owned by `ac_engine`. The two phases are mutually exclusive by FSM construction — zero functional penalty, half the memory area.
 
-### 3 · Division-Free Scoring via Reciprocal LUT
+### 3 · Division-Free Scoring
 
 The `score_unit` normalizes the raw match count to a 0–255 score without a hardware divider (which would cost significant area and timing margin on SKY130). A 64-entry reciprocal lookup table performs the equivalent of `score = (match_count / window_size) × 255` using only a multiply and a table read.
 
@@ -301,7 +302,7 @@ Full RTL-to-GDSII flow executed with **OpenLane / LibreLane** on the **SKY130 Op
 | Metric | Value |
 |--------|-------|
 | Die Bounding Box | 880.0 × 1031.66 µm |
-| Die Area | **907,861 µm² (0.908 mm²)** ✅ < 1 mm² target |
+| Die Area | **907,861 µm² (0.908 mm²)** |
 | Core Area | 876,865 µm² |
 | Core Utilization | **27.98 %** |
 | Total Standard Cells | 43,531 |
@@ -412,6 +413,8 @@ traceguard-x/
 │   ├── score_unit.v                   # Scoring & threshold
 │   ├── output_reg.v                   # GPIO driver & UART formatter
 │   └── pattern_sram.v                 # Pattern register file
+│   ├── ram_wrapper.v                  # RAM256_Banked wrapper (256×8, 1-bit byte-enable)
+│   └── ram_rtl.v                      # SRAM model (1-cycle read latency)
 │
 ├── tb/
 │   └── tb_top_full.sv                 # Full SystemVerilog testbench
